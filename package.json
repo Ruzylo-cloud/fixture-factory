@@ -1,0 +1,27 @@
+{
+  "name": "fixture-factory",
+  "version": "1.0.0",
+  "description": "Seeded, deterministic test fixture builder: sequences, pick, factory refs, traits, and afterBuild hooks. Zero runtime dependencies.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "keywords": [
+    "test-fixtures",
+    "factory",
+    "testing",
+    "mock-data",
+    "seeded-random",
+    "deterministic"
+  ],
+  "author": "Ruzylo-cloud",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

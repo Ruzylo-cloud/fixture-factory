@@ -1,0 +1,32 @@
+# fixture-factory
+
+> Seeded, deterministic test fixture builder: sequences, pick, factory refs, composable traits, and afterBuild hooks.
+
+This library defines fixture factories whose templates mix literal values, `sequence(fn)` (an
+incrementing index per build call), `pick(array)` (a seeded-random pick), and `ref(otherFactory)`
+(build a related fixture, with a ref-chain depth limit to guard against circular refs). Factories
+support composable named traits (partial-template overlays), an `afterBuild` hook for
+post-processing, and `build`/`buildList` for single or batch generation. Randomness is driven by a
+mulberry32 PRNG seeded at factory creation — two factories defined with the same seed and template
+produce byte-identical output, proven in the demo.
+
+## API
+
+- `define<T>(name: string, template: Template<T>, options?: FactoryOptions): Factory<T>`
+- `sequence<T>(fn: (index: number) => T): SequenceMarker<T>`
+- `pick<T>(values: readonly T[]): PickMarker<T>`
+- `ref<T>(factory: Factory<T>, overrides?: Partial<T>, maxDepth?: number): RefMarker<T>`
+- `mulberry32(seed: number): () => number`
+- `Factory.trait(name, partialTemplate): this`
+- `Factory.afterBuild(hook): this`
+- `Factory.build(overrides?, options?): T`
+- `Factory.buildList(n, overrides?, options?): T[]`
+- Types: `Template`, `FactoryOptions`, `BuildOptions`, `BuildContext`, `SequenceMarker`, `PickMarker`, `RefMarker`
+
+## Install
+
+```
+npm install fixture-factory
+```
+
+Part of the Ferrow open-source toolkit: https://github.com/Ruzylo-cloud/ferrow-toolkit — sponsored by https://ferrow.ai
