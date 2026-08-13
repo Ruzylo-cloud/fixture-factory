@@ -26,7 +26,7 @@ produce byte-identical output, proven in the demo.
 ## Install
 
 ```
-npm install fixture-factory
+npm install @ferrow/fixture-factory
 ```
 
 Part of the Ferrow open-source toolkit: https://github.com/FerrowAI/ferrow-toolkit — sponsored by https://ferrow.ai

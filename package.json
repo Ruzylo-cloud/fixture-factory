@@ -1,5 +1,5 @@
 {
-  "name": "fixture-factory",
+  "name": "@ferrow/fixture-factory",
   "version": "1.0.0",
   "description": "Seeded, deterministic test fixture builder: sequences, pick, factory refs, traits, and afterBuild hooks. Zero runtime dependencies.",
   "main": "dist/index.js",

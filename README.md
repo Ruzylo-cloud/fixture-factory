@@ -1,4 +1,8 @@
 # fixture-factory
+
+```sh
+npm install @ferrow/fixture-factory
+```
 ![CI](https://github.com/FerrowAI/fixture-factory/actions/workflows/ci.yml/badge.svg)
 
 Seeded, deterministic test fixture builder: sequences, pick, factory refs, composable traits, and
